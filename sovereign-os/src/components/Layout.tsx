@@ -1,10 +1,11 @@
 import { useEffect, useState } from 'react';
 import { NavLink, Outlet, useLocation } from 'react-router-dom';
-import { Home, PenLine, Briefcase, BookOpen, DollarSign, Image, Target, Settings, Clock, Sparkles, Rocket, Landmark, LogOut, Menu, X } from 'lucide-react';
+import { Home, CalendarCheck, PenLine, Briefcase, BookOpen, DollarSign, Image, Target, Settings, Clock, Sparkles, Rocket, Landmark, LogOut, Menu, X } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 
 const navItems = [
   { to: '/', icon: Home, label: 'Dashboard' },
+  { to: '/planner', icon: CalendarCheck, label: 'Planner' },
   { to: '/journal', icon: PenLine, label: 'Journal' },
   { to: '/work', icon: Briefcase, label: 'Work & Projects' },
   { to: '/timeline', icon: Clock, label: 'Daily Timeline' },

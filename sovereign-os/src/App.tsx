@@ -7,6 +7,7 @@ import { hasLocalData, importLocalDataToCloud } from './lib/localMigration';
 import Login from './pages/Login';
 import Layout from './components/Layout';
 import Dashboard from './pages/Dashboard';
+import Planner from './pages/Planner';
 import Journal from './pages/Journal';
 import JournalHistory from './pages/JournalHistory';
 import WorkProjects from './pages/WorkProjects';
@@ -107,6 +108,7 @@ function Gate() {
       <Routes>
         <Route path="/" element={<Layout />}>
           <Route index element={<Dashboard />} />
+          <Route path="planner" element={<Planner />} />
           <Route path="journal" element={<Journal />} />
           <Route path="journal/history" element={<JournalHistory />} />
           <Route path="work" element={<WorkProjects />} />
